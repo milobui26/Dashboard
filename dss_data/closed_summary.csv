@@ -1,0 +1,179 @@
+sales_agent,product,deals,wins
+Anna Snelling,GTX Basic,51,32
+Anna Snelling,GTX Plus Basic,48,25
+Anna Snelling,GTX Plus Pro,48,28
+Anna Snelling,MG Advanced,45,21
+Anna Snelling,MG Special,144,102
+Boris Faz,GTX Basic,26,17
+Boris Faz,GTX Plus Basic,42,28
+Boris Faz,GTX Plus Pro,29,18
+Boris Faz,GTX Pro,23,17
+Boris Faz,MG Advanced,19,12
+Boris Faz,MG Special,14,9
+Cassey Cress,GTX Basic,58,35
+Cassey Cress,GTX Plus Basic,43,26
+Cassey Cress,GTX Plus Pro,32,18
+Cassey Cress,GTX Pro,53,38
+Cassey Cress,MG Advanced,60,36
+Cassey Cress,MG Special,15,10
+Cecily Lampkin,GTX Basic,24,16
+Cecily Lampkin,GTX Plus Basic,20,16
+Cecily Lampkin,GTX Plus Pro,27,17
+Cecily Lampkin,MG Advanced,50,33
+Cecily Lampkin,MG Special,39,25
+Corliss Cosme,GTK 500,1,0
+Corliss Cosme,GTX Basic,54,36
+Corliss Cosme,GTX Plus Basic,44,27
+Corliss Cosme,GTX Plus Pro,38,30
+Corliss Cosme,GTX Pro,55,37
+Corliss Cosme,MG Advanced,21,9
+Corliss Cosme,MG Special,16,11
+Daniell Hammack,GTX Basic,18,11
+Daniell Hammack,GTX Plus Basic,53,31
+Daniell Hammack,GTX Plus Pro,27,18
+Daniell Hammack,GTX Pro,57,40
+Daniell Hammack,MG Advanced,22,8
+Daniell Hammack,MG Special,10,6
+Darcel Schlecht,GTK 500,1,0
+Darcel Schlecht,GTX Basic,53,36
+Darcel Schlecht,GTX Plus Basic,83,56
+Darcel Schlecht,GTX Plus Pro,47,33
+Darcel Schlecht,GTX Pro,265,160
+Darcel Schlecht,MG Advanced,61,36
+Darcel Schlecht,MG Special,43,28
+Donn Cantrell,GTX Basic,74,45
+Donn Cantrell,GTX Plus Basic,41,21
+Donn Cantrell,GTX Plus Pro,30,17
+Donn Cantrell,GTX Pro,73,40
+Donn Cantrell,MG Advanced,48,32
+Donn Cantrell,MG Special,9,3
+Elease Gluck,GTK 500,12,7
+Elease Gluck,GTX Basic,16,13
+Elease Gluck,GTX Plus Basic,7,5
+Elease Gluck,GTX Plus Pro,6,1
+Elease Gluck,GTX Pro,10,8
+Elease Gluck,MG Advanced,24,13
+Elease Gluck,MG Special,51,33
+Garret Kinder,GTX Basic,31,16
+Garret Kinder,GTX Plus Basic,12,8
+Garret Kinder,GTX Plus Pro,23,12
+Garret Kinder,GTX Pro,20,13
+Garret Kinder,MG Advanced,22,16
+Garret Kinder,MG Special,15,10
+Gladys Colclough,GTX Basic,26,14
+Gladys Colclough,GTX Plus Basic,29,18
+Gladys Colclough,GTX Plus Pro,25,14
+Gladys Colclough,GTX Pro,50,26
+Gladys Colclough,MG Advanced,53,33
+Gladys Colclough,MG Special,49,30
+Hayden Neloms,GTX Plus Basic,42,22
+Hayden Neloms,GTX Plus Pro,10,9
+Hayden Neloms,MG Advanced,77,59
+Hayden Neloms,MG Special,23,17
+James Ascencio,GTX Basic,54,34
+James Ascencio,GTX Plus Basic,23,14
+James Ascencio,GTX Plus Pro,64,44
+James Ascencio,GTX Pro,33,20
+James Ascencio,MG Advanced,16,12
+James Ascencio,MG Special,16,11
+Jonathan Berthelot,GTX Basic,110,71
+Jonathan Berthelot,GTX Plus Basic,54,34
+Jonathan Berthelot,GTX Plus Pro,8,5
+Jonathan Berthelot,GTX Pro,48,31
+Jonathan Berthelot,MG Advanced,18,9
+Jonathan Berthelot,MG Special,26,21
+Kami Bicknell,GTX Basic,108,71
+Kami Bicknell,GTX Plus Basic,50,26
+Kami Bicknell,GTX Plus Pro,18,15
+Kami Bicknell,GTX Pro,42,23
+Kami Bicknell,MG Advanced,26,18
+Kami Bicknell,MG Special,28,21
+Kary Hendrixson,GTX Basic,129,82
+Kary Hendrixson,GTX Plus Basic,51,30
+Kary Hendrixson,GTX Plus Pro,31,20
+Kary Hendrixson,GTX Pro,77,50
+Kary Hendrixson,MG Advanced,18,8
+Kary Hendrixson,MG Special,29,19
+Lajuana Vencill,GTX Basic,98,56
+Lajuana Vencill,GTX Plus Basic,25,15
+Lajuana Vencill,GTX Plus Pro,17,10
+Lajuana Vencill,MG Advanced,55,28
+Lajuana Vencill,MG Special,36,18
+Markita Hansen,GTK 500,5,3
+Markita Hansen,GTX Basic,47,29
+Markita Hansen,GTX Plus Basic,37,21
+Markita Hansen,GTX Plus Pro,14,7
+Markita Hansen,GTX Pro,30,18
+Markita Hansen,MG Advanced,40,24
+Markita Hansen,MG Special,54,28
+Marty Freudenburg,GTX Basic,26,17
+Marty Freudenburg,GTX Plus Basic,56,35
+Marty Freudenburg,GTX Plus Pro,32,23
+Marty Freudenburg,GTX Pro,16,10
+Marty Freudenburg,MG Advanced,41,20
+Marty Freudenburg,MG Special,23,17
+Maureen Marcano,GTX Basic,41,23
+Maureen Marcano,GTX Plus Basic,70,52
+Maureen Marcano,GTX Plus Pro,32,26
+Maureen Marcano,GTX Pro,30,23
+Maureen Marcano,MG Advanced,17,10
+Maureen Marcano,MG Special,23,15
+Moses Frase,GTX Basic,59,47
+Moses Frase,GTX Plus Basic,24,17
+Moses Frase,GTX Plus Pro,24,13
+Moses Frase,MG Advanced,42,26
+Moses Frase,MG Special,46,26
+Niesha Huffines,GTX Basic,53,32
+Niesha Huffines,GTX Plus Basic,54,35
+Niesha Huffines,GTX Plus Pro,15,12
+Niesha Huffines,GTX Pro,14,2
+Niesha Huffines,MG Advanced,17,12
+Niesha Huffines,MG Special,22,12
+Reed Clapper,GTX Basic,37,24
+Reed Clapper,GTX Plus Basic,42,28
+Reed Clapper,GTX Plus Pro,32,18
+Reed Clapper,GTX Pro,63,42
+Reed Clapper,MG Advanced,44,28
+Reed Clapper,MG Special,19,15
+Rosalina Dieter,GTK 500,6,5
+Rosalina Dieter,GTX Basic,15,10
+Rosalina Dieter,GTX Plus Basic,5,4
+Rosalina Dieter,GTX Plus Pro,2,1
+Rosalina Dieter,GTX Pro,7,6
+Rosalina Dieter,MG Advanced,23,16
+Rosalina Dieter,MG Special,52,30
+Rosie Papadopoulos,GTX Basic,9,7
+Rosie Papadopoulos,GTX Plus Basic,6,3
+Rosie Papadopoulos,GTX Plus Pro,18,10
+Rosie Papadopoulos,GTX Pro,31,25
+Rosie Papadopoulos,MG Advanced,24,13
+Rosie Papadopoulos,MG Special,33,20
+Versie Hillebrand,GTX Basic,20,13
+Versie Hillebrand,GTX Plus Basic,8,4
+Versie Hillebrand,GTX Plus Pro,21,15
+Versie Hillebrand,MG Advanced,46,27
+Versie Hillebrand,MG Special,169,117
+Vicki Laflamme,GTX Basic,83,56
+Vicki Laflamme,GTX Plus Basic,19,13
+Vicki Laflamme,GTX Plus Pro,27,16
+Vicki Laflamme,GTX Pro,59,40
+Vicki Laflamme,MG Advanced,79,45
+Vicki Laflamme,MG Special,80,51
+Violet Mclelland,GTX Basic,25,15
+Violet Mclelland,GTX Plus Basic,17,10
+Violet Mclelland,GTX Plus Pro,5,2
+Violet Mclelland,GTX Pro,9,5
+Violet Mclelland,MG Advanced,29,19
+Violet Mclelland,MG Special,108,71
+Wilburn Farren,GTX Basic,12,9
+Wilburn Farren,GTX Plus Basic,3,3
+Wilburn Farren,GTX Plus Pro,11,6
+Wilburn Farren,GTX Pro,13,9
+Wilburn Farren,MG Advanced,29,21
+Wilburn Farren,MG Special,11,7
+Zane Levy,GTX Basic,79,48
+Zane Levy,GTX Plus Basic,43,26
+Zane Levy,GTX Plus Pro,32,21
+Zane Levy,GTX Pro,69,46
+Zane Levy,MG Advanced,18,10
+Zane Levy,MG Special,20,10
